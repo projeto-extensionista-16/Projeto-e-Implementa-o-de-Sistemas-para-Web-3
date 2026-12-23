@@ -1,13 +1,21 @@
 # Quadro de Tarefas com Estrelas
 
 Projeto da disciplina Projeto e Implementação de Sistemas para Web III (UNIVASF).
-Autores: Erick Francisco da Silva e [nome do colega].
+Equipe: Eduardo, Edmilson, Erick, Karina e Rita (divisão de papéis abaixo).
 
 ## Problema
 Crianças de 6 a 10 anos nem sempre lembram ou se motivam a fazer as tarefas do dia. O sistema transforma a rotina em um quadro visual com recompensas em estrelas.
 
 ## Público
 Crianças de 6 a 10 anos e os adultos responsáveis. Só o adulto faz login; da criança guardamos no máximo um apelido.
+
+## Equipe e divisão de papéis
+
+| Área | Integrantes | Responsabilidades |
+|------|-------------|-------------------|
+| Frontend | Eduardo, Erick | Interface web mobile-first (login, quadro, cadastro de tarefa, parabéns), componentes reutilizáveis, validação e feedback nos formulários, acessibilidade e consumo da API |
+| Backend | Rita, Erick | API em PHP, regras de negócio (use cases), autenticação do responsável, validação no servidor |
+| Banco de Dados e Modelagem | Edmilson, Karina, Eduardo | Modelagem conceitual e lógica (DER), dicionário de dados, integridade relacional e proteção dos dados |
 
 ## Funcionalidades
 - Login do responsável, com erro claro
