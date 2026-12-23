@@ -9,13 +9,13 @@ As histórias devem ser registradas como **Issues no GitHub** com rótulos de pr
 
 | A fazer (Próximas Sprints — Módulo 2) | Em andamento (Fechamento Entrega 1) | Concluído (Entrega 1) |
 |---|---|---|
-| **#9** Desfazer conclusão da tarefa | **#7** Validação manual com teclado e leitor de tela | **#1** Login do responsável com feedback acessível |
-| **#10** Editar e excluir tarefa com confirmação | **#13** Publicação das Issues e PDFs no repositório | **#2** Cadastro de nova tarefa com validação |
-| **#11** Seletor visual de ícones e estrelas (1 a 5) | | **#3** Listagem responsiva em cards (`360/768/1280px`) |
-| **#12** Persistência em banco de dados (PDO) | | **#4** Concluir tarefa em um toque (`>= 44px`) |
-| | | **#5** Tela de recompensa (Parabéns) anunciada |
-| | | **#6** Saldo de estrelas e barra de progresso |
-| | | **#8** Botão Sair e encerramento de sessão |
+| **US-09** ([Issue #10](https://github.com/projeto-extensionista-16/Projeto-e-Implementa-o-de-Sistemas-para-Web-3/issues/10)) Desfazer conclusão da tarefa | **US-07** ([Issue #8](https://github.com/projeto-extensionista-16/Projeto-e-Implementa-o-de-Sistemas-para-Web-3/issues/8)) Validação manual final com leitor de tela | **US-01** ([Issue #2](https://github.com/projeto-extensionista-16/Projeto-e-Implementa-o-de-Sistemas-para-Web-3/issues/2)) Login do responsável com feedback acessível |
+| **US-10** ([Issue #11](https://github.com/projeto-extensionista-16/Projeto-e-Implementa-o-de-Sistemas-para-Web-3/issues/11)) Editar e excluir tarefa com confirmação | | **US-02** ([Issue #3](https://github.com/projeto-extensionista-16/Projeto-e-Implementa-o-de-Sistemas-para-Web-3/issues/3)) Cadastro de nova tarefa com validação |
+| **US-11** ([Issue #12](https://github.com/projeto-extensionista-16/Projeto-e-Implementa-o-de-Sistemas-para-Web-3/issues/12)) Seletor visual de ícones e estrelas (1 a 5) | | **US-03** ([Issue #4](https://github.com/projeto-extensionista-16/Projeto-e-Implementa-o-de-Sistemas-para-Web-3/issues/4)) Listagem responsiva em cards (`360/768/1280px`) |
+| **US-12** ([Issue #13](https://github.com/projeto-extensionista-16/Projeto-e-Implementa-o-de-Sistemas-para-Web-3/issues/13)) Persistência em banco de dados (PDO) | | **US-04** ([Issue #5](https://github.com/projeto-extensionista-16/Projeto-e-Implementa-o-de-Sistemas-para-Web-3/issues/5)) Concluir tarefa em um toque (`>= 44px`) |
+| | | **US-05** ([Issue #6](https://github.com/projeto-extensionista-16/Projeto-e-Implementa-o-de-Sistemas-para-Web-3/issues/6)) Tela de recompensa (Parabéns) anunciada |
+| | | **US-06** ([Issue #7](https://github.com/projeto-extensionista-16/Projeto-e-Implementa-o-de-Sistemas-para-Web-3/issues/7)) Saldo de estrelas e barra de progresso |
+| | | **US-08** ([Issue #9](https://github.com/projeto-extensionista-16/Projeto-e-Implementa-o-de-Sistemas-para-Web-3/issues/9)) Botão Sair e encerramento de sessão |
 
 ---
 

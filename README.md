@@ -60,8 +60,9 @@ Front-end e back-end ficam separados no mesmo repositório:
 - `docs/`: planejamento, backlog, avaliação heurística, protótipo e checklist de acessibilidade
 
 ## Documentação e Entregáveis (Entrega Parcial 1)
+- **Índice e Links Oficiais:** [docs/links.pdf](docs/links.pdf) ([versão Markdown](docs/links.md))
 - **Documento de Planejamento:** [docs/planejamento.pdf](docs/planejamento.pdf) ([versão Markdown](docs/planejamento.md))
 - **Relatório de Avaliação Heurística:** [docs/heuristica/relatorio.pdf](docs/heuristica/relatorio.pdf) ([versão Markdown](docs/heuristica/relatorio.md) e [evidências](docs/heuristica/evidencias/))
 - **Protótipo e Design System:** [docs/prototipo/README.md](docs/prototipo/README.md) ([Figma navegável](https://www.figma.com/design/sBkvfc69pFOr92kMOvwwOU/Quadro-de-Tarefas-com-Estrelas---Prot%C3%B3tipo?node-id=0-1&p=f&t=roIf0d6TtY81wSS9-0))
-- **Backlog e Quadro Kanban:** [docs/backlog.md](docs/backlog.md)
+- **Backlog e Quadro Kanban:** [docs/backlog.pdf](docs/backlog.pdf) ([versão Markdown](docs/backlog.md) e [GitHub Issues](https://github.com/projeto-extensionista-16/Projeto-e-Implementa-o-de-Sistemas-para-Web-3/issues))
 - **Checklist de Acessibilidade (WCAG AA):** [docs/acessibilidade.pdf](docs/acessibilidade.pdf) ([versão Markdown](docs/acessibilidade.md))
