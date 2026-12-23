@@ -14,10 +14,10 @@ export function montarLayout({ autenticado = false } = {}) {
         topo.innerHTML = `
             <div class="container barra__interno">
                 <a class="barra__marca" href="quadro.html">Estrelas</a>
-                <div class="barra__lado">
+                <nav class="barra__lado" aria-label="Navegação principal">
                     <span class="saldo" id="saldo" role="status">★ 0</span>
                     <a class="barra__sair" href="login.html" id="sair">Sair</a>
-                </div>
+                </nav>
             </div>`;
         document.getElementById('sair').addEventListener('click', async (evento) => {
             evento.preventDefault();
