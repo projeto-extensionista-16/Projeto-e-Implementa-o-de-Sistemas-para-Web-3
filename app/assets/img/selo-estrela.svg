@@ -1,0 +1,28 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="144" height="144" viewBox="0 0 144 144" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Marca/Selo estrela" filter="url(#filter0_d_0_20)">
+<path id="Vector" d="M94 10H50C33.4315 10 20 23.4315 20 40V84C20 100.569 33.4315 114 50 114H94C110.569 114 124 100.569 124 84V40C124 23.4315 110.569 10 94 10Z" fill="url(#paint0_linear_0_20)"/>
+<path id="Vector_2" d="M68.9 40.28C70.9667 36.0933 73.0333 36.0933 75.1 40.28L79.25 48.69C80.49 51.2033 82.4967 52.66 85.27 53.06L94.56 54.41C99.1733 55.0833 99.81 57.05 96.47 60.31L89.75 66.86C87.7433 68.8133 86.9767 71.17 87.45 73.93L89.04 83.18C89.8267 87.78 88.1567 88.9933 84.03 86.82L75.72 82.45C73.24 81.15 70.76 81.15 68.28 82.45L59.97 86.82C55.8433 88.9933 54.1733 87.78 54.96 83.18L56.55 73.93C57.0233 71.17 56.2567 68.8133 54.25 66.86L47.53 60.31C44.19 57.05 44.8267 55.0833 49.44 54.41L58.73 53.06C61.5033 52.66 63.51 51.2033 64.75 48.69L68.9 40.28Z" fill="url(#paint1_linear_0_20)"/>
+<path id="Vector_3" d="M103 26C103.96 30.3733 106.627 33.04 111 34C106.627 34.96 103.96 37.6267 103 42C102.04 37.6267 99.3733 34.96 95 34C99.3733 33.04 102.04 30.3733 103 26Z" fill="white"/>
+<path id="Vector_4" d="M41 84C41.6 86.7333 43.2667 88.4 46 89C43.2667 89.6 41.6 91.2667 41 94C40.4 91.2667 38.7333 89.6 36 89C38.7333 88.4 40.4 86.7333 41 84Z" fill="white" fill-opacity="0.75"/>
+</g>
+<defs>
+<filter id="filter0_d_0_20" x="0" y="0" width="144" height="144" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="4" operator="erode" in="SourceAlpha" result="effect1_dropShadow_0_20"/>
+<feOffset dy="10"/>
+<feGaussianBlur stdDeviation="12"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.16 0 0 0 0 0.14 0 0 0 0 0.47 0 0 0 0.28 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_20"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_20" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_0_20" x1="32" y1="14" x2="112" y2="110" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5B52D6"/>
+<stop offset="1" stop-color="#2A2478"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_20" x1="60" y1="34" x2="84" y2="90" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFE9A3"/>
+<stop offset="1" stop-color="#F5B21A"/>
+</linearGradient>
+</defs>
+</svg>
